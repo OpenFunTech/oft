@@ -1,6 +1,6 @@
 # 🚀 欢迎来到 OpenFunTech 社区
 
-[English](./README.md) | **简体中文**
+[English](./README.md) | [简体中文](./README_CN.md)
 
 <p align="center">
   <img src="./icon/openfuntech.jpg" alt="OpenFunTech" width="60"/><br/>
