@@ -9,16 +9,16 @@
 
 ## 🏗️ Pillars
 
-| SimWorld Community | LeoLinux Community | SagoraAI Community |
-|:-----------------:|:-----------------:|:-----------------:|
-| <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><img src="./icon/omnisoc.jpg" alt="HetWorld" width="64"/><br/><br/><b>Focus:</b> Heterogeneous SoC & Simulator Design</div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><img src="./icon/leolinux.jpg" alt="LeoLinux" width="64"/><br/><br/><b>Focus:</b> Linux Kernel & Virtualization Technology</div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><img src="./icon/AI.jpg" alt="SagoraAI" width="64"/><br/><br/><b>Focus:</b> AI Chip Intelligent Tools & SDKs</div> |
-| <div style="text-align:center;"><a href='https://github.com/hetworld'><b>Explore →</b></a></div> | <div style="text-align:center;"><a href='https://github.com/Leo-Linux'><b>Explore →</b></a></div> | <div style="text-align:center;"><a href='https://github.com/SagoraAI'><b>Explore →</b></a></div> |
+| SimWorld Community | HetSoc Community | LinkBay Community | SagoraAI Community | LeoLinux Community |
+|:-----------------:|:-----------------:|:-----------------:|:-----------------:|:-----------------:|
+| <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><img src="./icon/omnisoc.jpg" alt="SimWorld" width="64"/><br/><br/><b>Focus:</b> Simulation Platforms, Virtual Prototypes & Verification Evidence</div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><b style="font-size:18px;">HetSoc</b><br/><br/><b>Focus:</b> Heterogeneous SoC & CPU Architecture — RISC-V server CPU, RISC-V + GPGPU deep-fusion CPU</div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><b style="font-size:18px;">LinkBay</b><br/><br/><b>Focus:</b> Interconnect & I/O Virtualization — DPU/RDMA, VIRTIO-RDMA, virtio-nvme</div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><img src="./icon/AI.jpg" alt="SagoraAI" width="64"/><br/><br/><b>Focus:</b> AI Chip Projects, Tools & SDKs — Sagora GPGPU, AI toolchain</div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px; text-align:center;"><img src="./icon/leolinux.jpg" alt="LeoLinux" width="64"/><br/><br/><b>Focus:</b> Linux Kernel, Virtualization & Drivers</div> |
+| <div style="text-align:center;"><a href='https://github.com/hetworld'><b>Explore →</b></a></div> | <div style="text-align:center;"><b>Coming soon</b></div> | <div style="text-align:center;"><b>Coming soon</b></div> | <div style="text-align:center;"><a href='https://github.com/SagoraAI'><b>Explore →</b></a></div> | <div style="text-align:center;"><a href='https://github.com/Leo-Linux'><b>Explore →</b></a></div> |
 ---
 
 ## 📖 About Us
 
 OpenFunTech is a hardcore community focused on chips, system software, and AI.  
-We build heterogeneous simulation platforms, system architecture, and AI toolchains to provide full-stack capabilities from low-level logic to intelligent compute.  
+We build simulation platforms, heterogeneous SoC and CPU architecture, interconnect and I/O virtualization, and AI chip projects and toolchains to provide full-stack capabilities from low-level logic to intelligent compute.  
 The community promotes openness, inclusivity, and interest-driven culture, empowering every member to master core technologies and unleash creativity.
 
 ---
@@ -27,6 +27,6 @@ The community promotes openness, inclusivity, and interest-driven culture, empow
 
 **Software Defines the World**
 
-> We establish **heterogeneous simulation** as the foundation, fortify the **system architecture**, drive **intelligent compute**, and construct **high-fidelity digital twins**, achieving a full-stack closed-loop from logic to perception.
+> We establish **simulation** as the foundation, fortify the **system architecture**, drive **intelligent compute**, and construct **high-fidelity digital twins**, achieving a full-stack closed-loop from logic to perception.
 
 **Simulate All · Control the Core · Evolve Intelligence**
