@@ -9,7 +9,7 @@
 
 ## 🏗️ 社区支柱
 
-| SimWorld 社区 | HetSoc 社区 | LinkBay 社区 | SagoraAI 社区 | LeoLinux 社区 |
+| SimWorld 社区 | HetSoc<br/>社区 | LinkBay<br/>社区 | SagoraAI 社区 | LeoLinux 社区 |
 |-------------|-------------|-------------|---------------|---------------|
 | <div style="border:1px solid #ddd; border-radius:8px; padding:12px;"><p align="center"><img src="./icon/omnisoc.jpg" alt="SimWorld" width="64"/><br/><br/><b>核心：</b>仿真平台、虚拟原型与验证证据</p></div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px;"><p align="center"><b style="font-size:18px;">HetSoc</b><br/><br/><b>核心：</b>异构 SoC 与 CPU 架构——RISC-V 服务器 CPU、RISC-V + GPGPU 深度融合 CPU</p></div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px;"><p align="center"><b style="font-size:18px;">LinkBay</b><br/><br/><b>核心：</b>互联与 I/O 虚拟化——DPU/RDMA、VIRTIO-RDMA、virtio-nvme</p></div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px;"><p align="center"><img src="./icon/AI.jpg" alt="SagoraAI" width="64"/><br/><br/><b>核心：</b>AI 芯片项目、工具与 SDK——Sagora GPGPU、AI 工具链</p></div> | <div style="border:1px solid #ddd; border-radius:8px; padding:12px;"><p align="center"><img src="./icon/leolinux.jpg" alt="LeoLinux" width="64"/><br/><br/><b>核心：</b>Linux 内核、虚拟化与驱动</p></div> |
 | <p align="center"><a href='https://github.com/hetworld'><b>进入社区 →</b></a></p> | <p align="center"><b>即将开放</b></p> | <p align="center"><b>即将开放</b></p> | <p align="center"><a href='https://github.com/SagoraAI'><b>进入社区 →</b></a></p> | <p align="center"><a href='https://github.com/Leo-Linux'><b>进入社区 →</b></a></p> |
